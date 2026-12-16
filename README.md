@@ -105,6 +105,8 @@ Five learning paths, the AI PM skill map, and the three rules of this repo.
 | [**Evals**](02-technical-depth/evals.md) ⭐ | *Evals are the new PRD*: the single most differentiating AI PM skill |
 | [Model selection & cost](02-technical-depth/model-selection-and-cost.md) | The unit-economics math that gets you hired; verified July 2026 price map |
 
+To practice evals beyond this page, follow the [evals reading path for product managers](https://www.aievals.co/start/product-manager) on [AI Evals](https://www.aievals.co), a site by the author of this repo.
+
 ### [03 · Product Craft](03-product-craft/README.md)
 | Page | What it gives you |
 |---|---|
